@@ -44,11 +44,34 @@ cajonera.append("vestidos") #Agregamos "vestidos" al final de la lista
 print(cajonera) #Imprime: ['pantalones', 'sueters', 'calcetines', 'vestidos']
 # ✂️ Slicing
 # Algo de gran utilidad en Python es algo llamado Slicing o “Troceado”, que nos permite regresar una copia de parte de nuestra lista en base a índices específicos. La síntaxis utilizada es: [x:y], donde x es el índice inicial y y el índice final.
+# añadir 4 elementos más a la cajonera.
+
+cajonera.append("blusas")
+cajonera.append("faldas")
+cajonera.append("plugs")
+cajonera.append("mallas")
+
+print(", ".join(cajonera)) #Imprime: pantalones, sueters, calcetines, vestidos, blusas, faldas, plugs, mallas
+
 
 lista_grande = [2, 4, 6, 8, 10, 12, 14, 16]
 print(lista_grande[3:]) #Imprime:[8, 10, 12, 14, 16]
 print(lista_grande[:6]) #Imprime:[2, 4, 6, 8, 10, 12]
 print(lista_grande[3:6]) #Imprime:[8, 10, 12]
+
+# Ejercicio: crear una lista de numeros del 3 al 30 de 3 en 3
+# y utilizar slicing para imprimir los siguientes numeros:
+# 1° Entre 9 y 15
+# 2° superiores a 21
+# 3° inferiores a 18      troll
+# 4° entre 15 y 27
+
+lista_numeros = list(range(3, 31, 3)) 
+print(lista_numeros[2:5]) #Imprime: [9, 12, 15]
+print(lista_numeros[6:]) #Imprime: [24, 27, 30]
+print(lista_numeros[:6]) #Imprime: [3, 6, 9, 12, 15, 18]
+print(lista_numeros[4:9]) #Imprime: [15, 18, 21, 24, 27]
+
 # 🛠️ Funciones integradas
 # Existen múltiples funciones integradas que pueden utilizarse para secuencias todas las secuencias, incluídas tuplas y cadenas. Pero, ¿a qué nos referimos con secuencia? Piensa en una secuencia como cualquier cosa sobre la que podamos recorrer. A continuación te presentamos una función que utilizarás constantemente:
 
@@ -56,6 +79,13 @@ print(lista_grande[3:6]) #Imprime:[8, 10, 12]
 # vocales = ['a', 'e', 'i', 'o', 'u']
 # print(len(vocales)) #Imprime: 5
  
+# Ejemplos:
+numerosAleatorios = [67, 6767, 676767, 69, 6769, 420, 61]
+print(len(numerosAleatorios)) #Imprime: 7
+print(max(numerosAleatorios)) #Imprime: 676767
+print(min(numerosAleatorios)) #Imprime: 61
+print(sorted(numerosAleatorios)) #Imprime: [61, 67, 69, 420, 6767, 6769, 676767]
+
 
 # 📏 Ejemplos de funciones para secuencias
 # len(secuencia) #devuelve la longitud (cantidad de elementos) de una secuencia.
@@ -70,6 +100,12 @@ frozen = ["Elsa", "Anna", "Olaf"]
 frozen.pop() #Sintaxis: nombre_lista.funcion()
 print(frozen) #Imprime: ['Elsa', 'Anna']
 # Algunos métodos comunes para las listas son:
+
+listaSeries = ['Breaking Bad', 'Game of Thrones', 'The Office', 'Friends', 'Doctor House', 'Gotham', 'the Big Bang Theory']
+
+listaSeries.reverse() #Invierte el orden de los elementos en la lista.
+print(listaSeries) #Imprime: ['the Big Bang Theory', 'Gotham', 'Doctor House', 'Friends', 'The Office', 'Game of Thrones', 'Breaking Bad']
+listaSeries.append()
 
 # list.append(valor): añade un valor al final de la lista.
 # list.pop(índice): elimina un valor en la posición dada. Si no se pasa ningún parámetro, se eliminará el último valor en la lista.

@@ -124,3 +124,20 @@ print(f"¡Me encanta comer {comida1} y {comida2}!")
 # ---------------------------------------------------------------
 # (tu código aquí)
 print(f"¡ME ENCANTA COMER {comida1.upper()} Y {comida2.upper()}!")  # Usando .upper() para mostrar las comidas en mayúsculas
+
+letras = ["p", "i", "z", "z", "a", "n", "g"]
+print(f"me encanta comer {letras[0] + letras[1] + letras[5] + letras[6] + letras[4]}")
+
+#desafío extra: crear una lista con las letras separadas de la palabra
+#"Parangutirimicuaro"
+# crear 4 variables con las letras de la palabra y luego imprimir la palabra completa usando concatenación
+parangutirimicuaro = ["p", "a", "r", "a", "n", "g", "u", "t", "i", "r", "i", "m", "i", "c", "u", "a", "r", "o"]
+rimar = parangutirimicuaro[2] + parangutirimicuaro[8] + parangutirimicuaro[11] + parangutirimicuaro[1] + parangutirimicuaro[2]
+parar = parangutirimicuaro[0] + parangutirimicuaro[1] + parangutirimicuaro[2] + parangutirimicuaro[3] + parangutirimicuaro[2]
+girar = parangutirimicuaro[5] + parangutirimicuaro[8] + parangutirimicuaro[11] + parangutirimicuaro[1] + parangutirimicuaro[2]
+tirar = parangutirimicuaro[7] + parangutirimicuaro[8] + parangutirimicuaro[2] + parangutirimicuaro[1] + parangutirimicuaro[2]
+
+print(f"""Cuando comienzo a {rimar} ya no puedo {parar}
+Porque de pronto mi mente comienza a {girar}
+Y es que al momento que empiezo a divagar 
+Me doy cuenta que no puedo dejar de flow {tirar}""")
